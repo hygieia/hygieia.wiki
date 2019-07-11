@@ -1,8 +1,13 @@
 Below are the high level features that are part of Hygieia's Roadmap for the next 6 months.
 # 2019 Roadmap  
-<details><summary><b>1) Module Breakout</b></summary>
+<details>
+<summary>
+<b>1) Module Breakout</b>
 
 As part of the 2019 roadmap we will be working to break out each layer of Hygieia into its own repo. This includes the UI, API and each of the collectors. This will help us to better delegate ownership of modules leading to reduced response time for issues and simplifying the ability to build and maintain each module. This also allows users the flexibility to include only needed collectors in their projects.
+</summary>
+
+
 
 - [ ] UI
 - [x] API - [API](https://github.com/Hygieia/api)
