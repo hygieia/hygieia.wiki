@@ -51,11 +51,12 @@ As part of the 2019 roadmap we will be working to break out each layer of Hygiei
     - [x] subversion - [Subversion Collector](https://github.com/Hygieia/hygieia-scm-subversion-collector)
 * #### Test-results
     - [ ] jira-xray
-</details>
+</details>  
 
+<br>
 
 ***
-# Archived Roadmap
+### Archived Roadmap
 <details><summary><b>Archived Roadmap</b></summary>
 
 ### 1. Cloud Widget (for AWS for now)
