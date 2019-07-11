@@ -20,6 +20,18 @@ As part of the 2019 roadmap we will be working to break out each layer of Hygiei
 - [ ] cloud/aws
 - [ ] cloud/cloudwatch
 - [ ] cmdb/hpsm
+- [ ] deploy/udeploy
+- [ ] deploy/xldeploy
+- [ ] feature/gitlab
+- [ ] feature/jira
+- [ ] feature/rally
+- [ ] feature/versionone
+- [ ] library-policy/nexus-iq-collector
+- [ ] misc
+- [ ] misc
+- [ ] misc
+- [ ] misc
+
 
 
 ***
