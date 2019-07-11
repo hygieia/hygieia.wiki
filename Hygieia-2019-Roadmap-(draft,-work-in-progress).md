@@ -8,6 +8,8 @@ As part of the 2019 roadmap we will be working to break out each layer of Hygiei
 - [x] API - [API](https://github.com/Hygieia/api)
 - [ ] Audit API
 - [x] Core - [hyigiea-core](https://github.com/Hygieia/hygieia-core)
+#### Plugins:
+- [x] Jenkins - [Jenkins Plugin](https://github.com/Hygieia/hygieia-publisher-jenkins-plugin)
 
 #### Collectors:
 
@@ -44,8 +46,9 @@ As part of the 2019 roadmap we will be working to break out each layer of Hygiei
 * #### SCM 
     - [ ] bitbucket
     - [ ] github-graphql
-    - [ ] github
+    - [x] github
     - [ ] gitlab
+    - [x] subversion - [Subversion Collector](https://github.com/Hygieia/hygieia-scm-subversion-collector)
 * #### Test-results
     - [ ] jira-xray
 
