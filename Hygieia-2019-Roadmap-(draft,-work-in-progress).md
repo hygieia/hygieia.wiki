@@ -9,9 +9,20 @@ As part of the 2019 roadmap we will be working to break out each layer of Hygiei
 - [ ] Audit API
 - [x] Core - [hyigiea-core](https://github.com/Hygieia/hygieia-core)
 
+**Collectors:**
+- [ ] artifact/Artifactory
+- [ ] audit/NFRR 
+- [ ] build/Bamboo 
+- [ ] build/jenkins-codequality 
+- [ ] build/jenkins-cucumber 
+- [ ] build/jenkins 
+- [x] build/sonar - [Sonar Collector](https://github.com/Hygieia/hygieia-codequality-sonar-collector)
+- [ ] cloud/aws
+- [ ] cloud/cloudwatch
+- [ ] cmdb/hpsm
 
 
-
+***
 
 <details><summary><b>Archived Roadmap</b></summary>
 
