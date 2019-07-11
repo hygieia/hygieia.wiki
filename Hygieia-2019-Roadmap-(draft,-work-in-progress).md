@@ -1,7 +1,7 @@
 Below are the high level features that are part of Hygieia's Roadmap for the next 6 months.
 # 2019 Roadmap  
 
-### 1) Module Breakout 
+## 1) Module Breakout 
 As part of the 2019 roadmap we will be working to break out each layer of Hygieia into its own repo. This includes the UI, API and each of the collectors. This will help us to better delegate ownership of modules leading to reduced response time for issues and simplifying the ability to build and maintain each module. This also allows users the flexibility to include only needed collectors in their projects.
 
 - [ ] UI
@@ -9,28 +9,45 @@ As part of the 2019 roadmap we will be working to break out each layer of Hygiei
 - [ ] Audit API
 - [x] Core - [hyigiea-core](https://github.com/Hygieia/hygieia-core)
 
-**Collectors:**
-- [ ] artifact/Artifactory
-- [ ] audit/NFRR 
-- [ ] build/Bamboo 
-- [ ] build/jenkins-codequality 
-- [ ] build/jenkins-cucumber 
-- [ ] build/jenkins 
-- [x] build/sonar - [Sonar Collector](https://github.com/Hygieia/hygieia-codequality-sonar-collector)
-- [ ] cloud/aws
-- [ ] cloud/cloudwatch
-- [ ] cmdb/hpsm
-- [ ] deploy/udeploy
-- [ ] deploy/xldeploy
-- [ ] feature/gitlab
-- [ ] feature/jira
-- [ ] feature/rally
-- [ ] feature/versionone
-- [ ] library-policy/nexus-iq-collector
-- [ ] misc
-- [ ] misc
-- [ ] misc
-- [ ] misc
+#### Collectors:
+
+* #### Build
+    - [ ] Bamboo 
+    - [ ] jenkins-codequality 
+    - [ ] jenkins-cucumber 
+    - [ ] jenkins 
+    - [x] sonar - [Sonar Collector](https://github.com/Hygieia/hygieia-codequality-sonar-collector)
+* #### Artifact
+    - [ ] Artifactory
+* #### Audit
+    - [ ] NFRR
+* #### Cloud 
+    - [ ] aws
+    - [ ] cloudwatch
+* #### Cmdb 
+    - [ ] hpsm
+* #### Deploy 
+    - [ ] udeploy
+    - [ ] xldeploy
+* #### Feature 
+    - [ ] gitlab
+    - [ ] jira
+    - [ ] rally
+    - [ ] versionone
+* #### Library-policy 
+    - [ ] nexus-iq-collector
+* #### Misc 
+    - [ ] chat-ops
+    - [ ] score
+* #### Performance 
+    - [ ] performance/appdynamics
+* #### SCM 
+    - [ ] bitbucket
+    - [ ] github-graphql
+    - [ ] github
+    - [ ] gitlab
+* #### Test-results
+    - [ ] jira-xray
 
 
 
