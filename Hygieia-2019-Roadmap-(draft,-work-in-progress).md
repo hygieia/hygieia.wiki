@@ -13,8 +13,8 @@ As part of the 2019 roadmap we will be working to break out each layer of Hygiei
 
 
 
+<details><summary><b>Archived Roadmap</b></summary>
 
-# Archived Roadmap
 ### 1. Cloud Widget (for AWS for now)
 **Configuration**: User will enter Access Key and Secret Key to configure the widget
 **View:** 
@@ -32,3 +32,5 @@ Detailed view (upon clicking a chart/graph):
 
 ### 2. Product Level view
 Currently Hygieia displays dashboard for a single "component" (one team, one source repo, one build job etc.). We have received a lot of demand to create a higher level view (call it "Product Level" view) that will display some aggregated data across the "components" that are configured to be a part of a "product". We are still in the design and test mode with this but will publish the first update early 2016.
+</details>
+
