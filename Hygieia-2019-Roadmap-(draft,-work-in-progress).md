@@ -22,7 +22,7 @@ As part of the 2019 roadmap we will be working to break out each layer of Hygiei
     - [ ] Bamboo 
     - [ ] jenkins-codequality 
     - [ ] jenkins-cucumber 
-    - [ ] jenkins 
+    - [x] jenkins 
     - [x] sonar - [Sonar Collector](https://github.com/Hygieia/hygieia-codequality-sonar-collector)
 * #### Artifact
     - [ ] Artifactory
@@ -49,9 +49,9 @@ As part of the 2019 roadmap we will be working to break out each layer of Hygiei
 * #### Performance 
     - [ ] performance/appdynamics
 * #### SCM 
-    - [ ] bitbucket
+    - [x] bitbucket - [Bitbucket Collector](https://github.com/Hygieia/hygieia-scm-bitbucket-collector)
     - [ ] github-graphql
-    - [x] github
+    - [x] github - [Github Collector](https://github.com/Hygieia/hygieia-scm-github-collector)
     - [ ] gitlab
     - [x] subversion - [Subversion Collector](https://github.com/Hygieia/hygieia-scm-subversion-collector)
 * #### Test-results
