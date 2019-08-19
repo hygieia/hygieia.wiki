@@ -20,4 +20,4 @@ You do need update `docker-compose.yml`, because the part of `api` has been move
 
 You can copy it from this commit: 
 
-https://github.com/Hygieia/Hygieia/commit/924bf1e4a4b5aed15152694a30038701ba4053ba#diff-4e5e90c6228fd48698d074241c2ba760
+https://github.com/Hygieia/Hygieia/blob/924bf1e4a4b5aed15152694a30038701ba4053ba/docker-compose.yml
