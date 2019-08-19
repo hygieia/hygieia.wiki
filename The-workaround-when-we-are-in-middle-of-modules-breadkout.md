@@ -15,3 +15,9 @@ git clone https://github.com/Hygieia/api.git
 # set up properties files
 docker-compose up -d 
 ```
+
+You do need update `docker-compose.yml`, because the part of `api` has been moved out, because of modules breakout. 
+
+You can copy it from this commit: 
+
+https://github.com/Hygieia/Hygieia/commit/924bf1e4a4b5aed15152694a30038701ba4053ba#diff-4e5e90c6228fd48698d074241c2ba760
