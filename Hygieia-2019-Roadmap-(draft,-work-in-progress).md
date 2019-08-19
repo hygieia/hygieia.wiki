@@ -10,52 +10,52 @@ As part of the 2019 roadmap we will be working to break out each layer of Hygiei
 
 
 - [ ] UI
-- [x] API - [API](https://github.com/Hygieia/api)
+- [x] API - [api](https://github.com/Hygieia/api)
 - [ ] Audit API
-- [x] Core - [hyigiea-core](https://github.com/Hygieia/hygieia-core)
+- [x] Core - [hygieia-core](https://github.com/Hygieia/hygieia-core)
 #### Plugins:
-- [x] Jenkins - [Jenkins Plugin](https://github.com/Hygieia/hygieia-publisher-jenkins-plugin)
+- [x] Jenkins - [hygieia-publisher-jenkins-plugin](https://github.com/Hygieia/hygieia-publisher-jenkins-plugin)
 
 #### Collectors:
 
 * #### Build
-    - [ ] Bamboo 
-    - [ ] jenkins-codequality 
-    - [ ] jenkins-cucumber 
-    - [x] jenkins 
-    - [x] sonar - [Sonar Collector](https://github.com/Hygieia/hygieia-codequality-sonar-collector)
+    - [x] Bamboo - [hygieia-build-bamboo-collector](https://github.com/Hygieia/hygieia-build-bamboo-collector)
+    - [x] jenkins-codequality - [hygieia-codequality-jenkins-collector](https://github.com/Hygieia/hygieia-codequality-jenkins-collector)
+    - [x] jenkins-cucumber - [hygieia-jenkins-cucumber-collector](https://github.com/Hygieia/hygieia-jenkins-cucumber-collector)
+    - [x] jenkins - [hygieia-build-jenkins-collector](https://github.com/Hygieia/hygieia-build-jenkins-collector)
+    - [x] sonar - [hygieia-codequality-sonar-collector](https://github.com/Hygieia/hygieia-codequality-sonar-collector)
 * #### Artifact
     - [ ] Artifactory
 * #### Audit
-    - [ ] NFRR
+    - [x] NFRR - [hygieia-audit-nfrr-collector](https://github.com/Hygieia/hygieia-audit-nfrr-collector)
 * #### Cloud 
-    - [ ] aws
-    - [ ] cloudwatch
+    - [x] aws - [hygieia-cloud-aws-collector](https://github.com/Hygieia/hygieia-cloud-aws-collector)
+    - [x] cloudwatch - [hygieia-cloud-cloudwatch-collector](https://github.com/Hygieia/hygieia-cloud-cloudwatch-collector)
 * #### Cmdb 
-    - [ ] hpsm
+    - [x] hpsm - [hygieia-cmdb-hpsm-collector](https://github.com/Hygieia/hygieia-cmdb-hpsm-collector)
 * #### Deploy 
-    - [ ] udeploy
-    - [ ] xldeploy
+    - [x] udeploy - [hygieia-deploy-udeploy-collector](https://github.com/Hygieia/hygieia-deploy-udeploy-collector)
+    - [x] xldeploy - [hygieia-deploy-xldeploy-collector](https://github.com/Hygieia/hygieia-deploy-xldeploy-collector)
 * #### Feature 
-    - [ ] gitlab
-    - [ ] jira
-    - [ ] rally
-    - [ ] versionone
+    - [x] gitlab - [hygieia-feature-gitlab-collector](https://github.com/Hygieia/hygieia-feature-gitlab-collector)
+    - [x] jira - [hygieia-feature-jira-collector](https://github.com/Hygieia/hygieia-feature-jira-collector)
+    - [x] rally - [hygieia-feature-rally-collector](https://github.com/Hygieia/hygieia-feature-rally-collector)
+    - [x] versionone - [hygieia-feature-versionone-collector](https://github.com/Hygieia/hygieia-feature-versionone-collector)
 * #### Library-policy 
-    - [ ] nexus-iq-collector
+    - [x] nexus-iq-collector - [hygieia-oss-nexusiq-collector](https://github.com/Hygieia/hygieia-oss-nexusiq-collector)
 * #### Misc 
-    - [ ] chat-ops
-    - [ ] score
+    - [x] chat-ops - [hygieia-misc-chatops-collector](https://github.com/Hygieia/hygieia-misc-chatops-collector)
+    - [x] score - [hygieia-misc-score-collector](https://github.com/Hygieia/hygieia-misc-score-collector)
 * #### Performance 
-    - [ ] performance/appdynamics
+    - [x] performance/appdynamics - [hygieia-perf-appdynamics-collector](https://github.com/Hygieia/hygieia-perf-appdynamics-collector)
 * #### SCM 
-    - [x] bitbucket - [Bitbucket Collector](https://github.com/Hygieia/hygieia-scm-bitbucket-collector)
-    - [ ] github-graphql
-    - [x] github - [Github Collector](https://github.com/Hygieia/hygieia-scm-github-collector)
-    - [ ] gitlab
-    - [x] subversion - [Subversion Collector](https://github.com/Hygieia/hygieia-scm-subversion-collector)
+    - [x] bitbucket - [hygieia-scm-bitbucket-collector](https://github.com/Hygieia/hygieia-scm-bitbucket-collector)
+    - [x] github-graphql - [hygieia-scm-github-graphql-collector](https://github.com/Hygieia/hygieia-scm-github-graphql-collector)
+    - [x] github - [hygieia-scm-github-collector](https://github.com/Hygieia/hygieia-scm-github-collector)
+    - [x] gitlab - [hygieia-scm-gitlab-collector](https://github.com/Hygieia/hygieia-scm-gitlab-collector)
+    - [x] subversion - [hygieia-scm-subversion-collector](https://github.com/Hygieia/hygieia-scm-subversion-collector)
 * #### Test-results
-    - [ ] jira-xray
+    - [x] jira-xray - [hygieia-testresults-jiraxray-collector](https://github.com/Hygieia/hygieia-testresults-jiraxray-collector)
 </details>  
 
 <br>
