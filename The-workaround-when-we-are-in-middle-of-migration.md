@@ -1,0 +1,15 @@
+the exist installation document http://hygieia.github.io/Hygieia/getting_started.html is broken when we are in middle of [migration](https://github.com/Hygieia/Hygieia/wiki/Hygieia-2019-Roadmap-(draft,-work-in-progress)
+
+I spend 3 days to fingure it out. The simplest solution is, 
+
+Clone the repo api directly under Hygieia repo. 
+
+```
+git clone https://github.com/Hygieia/Hygieia.git
+cd Hygieia
+git clone https://github.com/Hygieia/api.git
+# run the build commands
+# `mvn clean install package` in seperate repo `hygieia-core`, folder `api` and repo `hygieia`
+# set up properties files
+docker-compose up -d 
+```
