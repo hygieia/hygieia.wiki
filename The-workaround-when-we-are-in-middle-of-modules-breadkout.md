@@ -18,6 +18,16 @@ docker-compose up -d
 
 You do need update `docker-compose.yml`, because the part of `api` has been moved out in latest commit, because of modules breakout. 
 
-You can copy it from this commit: 
+```
+  api:
+    build: api
+    image: hygieia-api
+    depends_on:
+      - db-setup
+    ports:
+      - "8080:8080"
+```
+
+You can reference it from this commit: 
 
 https://github.com/Hygieia/Hygieia/blob/924bf1e4a4b5aed15152694a30038701ba4053ba/docker-compose.yml#L18-L23
