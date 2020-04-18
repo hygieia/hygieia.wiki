@@ -4,13 +4,16 @@
 * Upgrade Hygieia UI to Angular8.
 * Upgrade Hygieia Components to Spring 5.2.x and Spring Boot 2.2.x.
 * Database abstraction framework to support NoSQL DBs in addition to MongoDB.
+* Integration with SpringCloud.
 * Kubernetes helm chart based onboarding and setup.
 * Publish Hygieia artifacts to Jfrog Jcenter (clone of Maven Central).
 
 
 ## Feature Additions/Enhancements
 * Redesign Widgets to display additional details and UI enhancements to team dashboard.
-* Additional cards in Hygieia Executive Dashboard supporting DORA metrics. 
+* Ability to run Collectors with a selection criteria for scalability.
+* Additional cards in Hygieia Executive Dashboard supporting DORA metrics.
+* Expand Webhook Integrations across more tools for real time data push to Hygieia.
 * Implement User Analytics for Hygieia UI.
 * Implement learning models across the Hygieia Metrics data to provide Predictions.
 * Updated user/install documentation across entire project and easier onboarding.
