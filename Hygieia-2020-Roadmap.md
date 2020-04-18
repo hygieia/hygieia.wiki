@@ -2,19 +2,20 @@
 
 ## Technical Enhancements
 * Upgrade Hygieia UI to Angular8.
-* Upgrade Hygieia Components to Spring 5.2.x and Spring Boot 2.2.x upgrades.
-* Updated user/install documentation across entire project and easier onboarding.
-* Database abstraction layer for NoSQL DBs to add compatibility with NoSQL DBs in addition to MongoDB
-* Implementing Jfrog Bintray to publish artifacts to Jcenter (clone of Maven Central)
+* Upgrade Hygieia Components to Spring 5.2.x and Spring Boot 2.2.x.
+* Database abstraction framework to support NoSQL DBs in addition to MongoDB.
 * Kubernetes helm chart based onboarding and setup.
+* Publish Hygieia artifacts to Jfrog Jcenter (clone of Maven Central).
+
 
 ## Feature Additions/Enhancements
-* UI enhancements to team dashboard widgets.
-* Additional executive dashboard cards for to DORA metrics. 
+* Redesign Widgets to display additional details and UI enhancements to team dashboard.
+* Additional cards in Hygieia Executive Dashboard supporting DORA metrics. 
 * Implement User Analytics for Hygieia UI.
-* Pending these enhancements, we are considering collectors for Azure DevOps, GitLab, and ServiceNow, and doing feasibility assessment on capturing user analytics
+* Implement learning models across the Hygieia Metrics data to provide Predictions.
+* Updated user/install documentation across entire project and easier onboarding.
 
-## New Collectors
-* Terraform Collector (in-progress)
+## New Collectors for Hygieia
+* Terraform Collector ([in-progress](https://github.com/Hygieia/hygieia-iac-terraform-collector))
 * Azure Devops Collector
 * ServiceNow Collector 
