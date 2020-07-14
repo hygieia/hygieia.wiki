@@ -6,7 +6,6 @@
 * Database abstraction framework to support NoSQL DBs in addition to MongoDB.
 * Integration with SpringCloud.
 * Kubernetes helm chart based onboarding and setup.
-* Publish Hygieia artifacts to Jfrog Jcenter (clone of Maven Central).
 
 
 ## Feature Additions/Enhancements
