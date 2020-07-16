@@ -19,6 +19,7 @@
 
 ## New Collectors for Hygieia
 * Terraform Collector ((https://github.com/Hygieia/hygieia-iac-terraform-collector)) (Done)
+* Docker Collector ((https://github.com/Hygieia/hygieia-docker-collector)) (Done) 
+* K8S Helm collector ((https://github.com/Hygieia/hygieia-helm-collector)) (In-Progress)
 * Azure Devops Collector (Backlog)
 * ServiceNow Collector  (Backlog)
-* K8S Helm collector (In-Progress)
