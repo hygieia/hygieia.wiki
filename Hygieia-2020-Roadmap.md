@@ -4,7 +4,7 @@
 * Upgrade Hygieia UI to Angular8. (Done)
 * Upgrade Hygieia Components to Spring 5.2.x and Spring Boot 2.2.x. (In-Progress)
 * Database abstraction framework to support NoSQL DBs in addition to MongoDB. (In-Progress, expected completion Q4)
-* Integration with SpringCloud. (Expected completion Q4 or early 2021)
+* Integration with spring-cloud-stream. (Expected completion Q4 or early 2021)
 * Kubernetes helm chart based onboarding and setup. (In-Progress, under analysis/design.... help needed!)
 
 
@@ -21,6 +21,7 @@
 * Terraform Collector ((https://github.com/Hygieia/hygieia-iac-terraform-collector)) (Done)
 * Docker Collector ((https://github.com/Hygieia/hygieia-docker-collector)) (Done) 
 * Whitesource Collector ((https://github.com/Hygieia/hygieia-whitesource-collector)) (Done)
-* K8S Helm Collector ((https://github.com/Hygieia/hygieia-helm-collector)) (In-Progress)
+* K8S Helm Collector ((https://github.com/Hygieia/hygieia-helm-collector)) (Done)
+* Github Workflow/Actions Collector (in-progress)
 * Azure Devops Collector (Backlog)
 * ServiceNow Collector  (Backlog)
